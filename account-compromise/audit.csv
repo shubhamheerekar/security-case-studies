@@ -1,0 +1,6 @@
+time,user,ip,action,detail
+2026-12-03 14:20,m.hale,192.0.2.44,create inbox rule,Move newsletters to Later
+2026-12-08 02:31,m.hale,203.0.113.80,create inbox rule,Move mail containing invoice to RSS Feeds and mark as read
+2026-12-08 02:40,m.hale,203.0.113.80,grant app consent,Mail Sync Helper: Mail.Read offline_access
+2026-12-08 02:47,m.hale,203.0.113.80,add MFA method,Authenticator app on new device
+2026-12-08 09:15,d.shah,192.0.2.45,change password,User changed own password

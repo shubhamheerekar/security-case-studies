@@ -1,0 +1,13 @@
+control,name,evidence_seen,status,likelihood,impact,action,owner,weeks
+A.5.15,Access control,Written policy approved this year,met,2,3,Review yearly,IT lead,52
+A.5.17,Authentication information,MFA is on for staff but older mail sign-in still skips it,partial,4,5,Turn off older mail sign-in and test shared mailboxes first,IT lead,2
+A.5.18,Access rights,3 of 10 sampled leavers still had active accounts,partial,4,4,Disable accounts from the HR leaver form the same day,HR and IT,3
+A.5.19,Information security in supplier relationships,No security questions asked of the 6 main suppliers,gap,3,4,Send a short questionnaire starting with the hosting supplier,Operations,8
+A.5.24,Incident management planning and preparation,No written plan and staff name different contacts,gap,3,5,Write a two-page plan and run one practice,IT lead,4
+A.5.30,ICT readiness for business continuity,Recovery order agreed but never tested,partial,2,5,Run a half-day recovery test,IT lead,10
+A.6.3,Awareness and training,22 of 40 staff finished this year's training,partial,3,3,Assign to the remaining 18 and report monthly,HR,6
+A.8.2,Privileged access rights,5 people use admin accounts for daily work,gap,4,5,Give separate admin accounts and cut the group to 2,IT lead,3
+A.8.8,Management of technical vulnerabilities,Monthly scans run but fixes have no deadline,partial,3,4,Set deadlines by priority and report what is overdue,IT lead,4
+A.8.13,Information backup,Daily backups and a restore tested in October,met,2,5,Repeat the restore test every quarter,IT lead,13
+A.8.15,Logging,Sign-in logs are kept for 30 days only,partial,3,4,Keep sign-in and audit logs for 12 months,IT lead,6
+A.8.16,Monitoring activities,Nobody is assigned to check alerts,gap,4,4,Name an owner and a daily check,IT lead,3

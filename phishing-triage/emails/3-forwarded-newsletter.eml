@@ -1,0 +1,10 @@
+From: Lettings Weekly <news@lettingsweekly.example>
+Reply-To: editor@lettingsweekly.example
+To: m.hale@company.example
+Subject: Rent rules: what changes today
+Authentication-Results: mx.company.example; spf=fail smtp.mailfrom=lettingsweekly.example; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>This week's news for lettings teams.</p>
+<p><a href="https://lettingsweekly.example/issue-48">Read issue 48</a></p>

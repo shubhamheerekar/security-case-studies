@@ -1,0 +1,9 @@
+From: Paywell Accounts <accounts@paywell.example>
+To: m.hale@company.example
+Subject: Your December invoice
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=paywell.example; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Your December invoice is ready.</p>
+<p><a href="https://paywell.example/invoices">View invoice</a></p>

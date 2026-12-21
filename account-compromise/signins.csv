@@ -1,0 +1,18 @@
+time,user,ip,country,client,mfa,result
+2026-12-01 08:58,m.hale,192.0.2.44,GB,browser,yes,success
+2026-12-02 09:04,m.hale,192.0.2.44,GB,browser,yes,success
+2026-12-03 09:01,m.hale,192.0.2.44,GB,browser,yes,success
+2026-12-04 08:55,m.hale,192.0.2.61,GB,mobile app,yes,success
+2026-12-07 09:03,m.hale,192.0.2.44,GB,browser,yes,success
+2026-12-08 02:10,a.osei,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:10,b.lin,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:11,c.reid,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:12,d.shah,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:12,e.novak,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:13,j.ward,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:14,k.mori,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:15,m.hale,198.51.100.24,NL,IMAP,no,success
+2026-12-08 02:16,p.byrne,198.51.100.24,NL,IMAP,no,failure
+2026-12-08 02:24,m.hale,203.0.113.80,NL,browser,no,success
+2026-12-08 09:02,m.hale,192.0.2.44,GB,browser,yes,success
+2026-12-08 09:06,d.shah,192.0.2.45,GB,browser,yes,success

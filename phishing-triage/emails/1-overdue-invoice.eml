@@ -1,0 +1,10 @@
+From: Paywell Accounts <accounts@paywe11.example>
+Reply-To: payments.desk@mailbox.example
+To: m.hale@company.example
+Subject: Overdue invoice, action needed today
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=paywe11.example; dkim=none; dmarc=none
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Your account will be suspended today unless you confirm the new bank details.</p>
+<p><a href="https://paywe11.example/login">https://paywell.example/invoices</a></p>
