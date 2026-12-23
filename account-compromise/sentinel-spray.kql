@@ -1,0 +1,10 @@
+// Sentinel: one address sprays many accounts and gets into at least one.
+// Legacy mail clients (IMAP, POP, SMTP) are flagged because they skip MFA.
+SigninLogs
+| where TimeGenerated > ago(1h)
+| summarize Failed = dcountif(UserPrincipalName, ResultType == "50126"),
+            GotIn = make_set_if(UserPrincipalName, ResultType == "0", 20),
+            Clients = make_set(ClientAppUsed, 5)
+    by IPAddress
+| where Failed >= 5 and array_length(GotIn) > 0
+| extend LegacyAuth = Clients has_any ("IMAP4", "POP3", "Authenticated SMTP")
