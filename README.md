@@ -4,12 +4,15 @@ Three practice investigations showing how I work through a security problem. Eac
 
 **The data is made up.** No person, company or incident here is real. The IP addresses and `.example` domains are reserved for documentation.
 
+![Output from the sample data](docs/output.png)
+
 ## Contents
 
 - [Account compromise](#account-compromise)
 - [Phishing triage](#phishing-triage)
 - [ISO 27001 gap assessment](#iso-27001-gap-assessment)
 - [Run the checks](#run-the-checks)
+- [Tests](#tests)
 
 ## Account compromise
 
@@ -43,4 +46,11 @@ Needs Python 3.9 or later and nothing else.
 python account-compromise/run_checks.py
 python phishing-triage/triage.py
 python iso27001-gap/rank_gaps.py
+```
+
+## Tests
+
+```bash
+pip install pytest
+python -m pytest
 ```
